@@ -32,7 +32,3 @@ videos/test.mp4
 ```
 
 The YOLOv8 model weights are downloaded automatically during the first run.
-
-## Author
-
-T. Aishika Zaara Pathan
